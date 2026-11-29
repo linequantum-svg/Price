@@ -357,7 +357,7 @@
     bulk: "10,20$",
     image: "images/markers/languo-m720-24.jpg",
     availabilityUrl: "https://bit.ly/45isFp3",
-    availability: "Немає в наявності"
+    availability: "В наявності"
   },
   {
     name: "Маркери акрилові Languo M720-23, набір 36 кольорів",
@@ -367,7 +367,7 @@
     bulk: "13,90$",
     image: "images/markers/languo-m720-36.jpg",
     availabilityUrl: "https://bit.ly/45isFp3",
-    availability: "Немає в наявності"
+    availability: "В наявності"
   },
   {
     name: "Маркери акрилові Languo M720-24, набір 48 кольорів",
@@ -377,7 +377,7 @@
     bulk: "17,30$",
     image: "images/markers/languo-m720-48.jpg",
     availabilityUrl: "https://bit.ly/45isFp3",
-    availability: "Немає в наявності"
+    availability: "В наявності"
   },
   {
     name: "Маркери акрилові Languo M720-25, набір 60 кольорів",
@@ -387,7 +387,7 @@
     bulk: "20,40$",
     image: "images/markers/languo-m720-60.jpg",
     availabilityUrl: "https://bit.ly/45isFp3",
-    availability: "Немає в наявності"
+    availability: "В наявності"
   },
   {
     name: "Маркери акрилові Languo M720-29, набір 96 кольорів",
@@ -397,7 +397,7 @@
     bulk: "30,30$",
     image: "images/markers/languo-m720-96.jpg",
     availabilityUrl: "https://bit.ly/45isFp3",
-    availability: "Немає в наявності"
+    availability: "В наявності"
   },
   {
     name: "Маркери акрилові Languo M720-30, набір 192 кольори",
@@ -407,7 +407,7 @@
     bulk: "55,30$",
     image: "images/markers/languo-m720-192.jpg",
     availabilityUrl: "https://bit.ly/45isFp3",
-    availability: "Немає в наявності"
+    availability: "В наявності"
   },
   {
     name: "Маркери акрилові Languo M720-31, набір 240 кольорів",
@@ -417,7 +417,7 @@
     bulk: "65,30$",
     image: "images/markers/languo-m720-240.jpg",
     availabilityUrl: "https://bit.ly/45isFp3",
-    availability: "Немає в наявності"
+    availability: "В наявності"
   },
   {
     name: "Маркери акрилові Languo M720-37, набір 288 кольорів",
@@ -427,7 +427,7 @@
     bulk: "85$",
     image: "images/markers/languo-m720-288.jpg",
     availabilityUrl: "https://bit.ly/45isFp3",
-    availability: "Немає в наявності"
+    availability: "В наявності"
   },
   {
     name: "Маркери акрилові Languo M720-52, набір 384 кольори",
@@ -437,7 +437,7 @@
     bulk: "110$",
     image: "images/markers/languo-m720-384.jpg",
     availabilityUrl: "https://bit.ly/45isFp3",
-    availability: "Немає в наявності"
+    availability: "В наявності"
   },
   {
     name: "Ручки гелеві акрилові Languo P650-16, набір 36 кольорів",
@@ -447,7 +447,7 @@
     bulk: "8,90$",
     image: "images/markers/languo-p650-36.jpg",
     availabilityUrl: "https://bit.ly/45isFp3",
-    availability: "Немає в наявності"
+    availability: "В наявності"
   },
   {
     name: "Ручки гелеві акрилові Languo P650-17, набір 54 кольори",
@@ -457,7 +457,7 @@
     bulk: "13$",
     image: "images/markers/languo-p650-54.jpg",
     availabilityUrl: "https://bit.ly/45isFp3",
-    availability: "Немає в наявності"
+    availability: "В наявності"
   },
   {
     name: "Ручки гелеві акрилові Languo P650-18, набір 72 кольори",
@@ -467,7 +467,7 @@
     bulk: "16,80$",
     image: "images/markers/languo-p650-72.jpg",
     availabilityUrl: "https://bit.ly/45isFp3",
-    availability: "Немає в наявності"
+    availability: "В наявності"
   },
   {
     name: "Ручки гелеві акрилові Languo P650-19, набір 90 кольорів",
@@ -477,7 +477,7 @@
     bulk: "20,70$",
     image: "images/markers/languo-p650-90.jpg",
     availabilityUrl: "https://bit.ly/45isFp3",
-    availability: "Немає в наявності"
+    availability: "В наявності"
   },
   {
     name: "Ручки гелеві акрилові Languo P650-20, набір 144 кольори",
@@ -487,7 +487,7 @@
     bulk: "33,20$",
     image: "images/markers/languo-p650-144.jpg",
     availabilityUrl: "https://bit.ly/45isFp3",
-    availability: "Немає в наявності"
+    availability: "В наявності"
   }
 ];
 
