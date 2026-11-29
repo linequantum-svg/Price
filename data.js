@@ -924,27 +924,6 @@
         "drop":  "230"
     },
     {
-        "name":  "GT9 Ultra Чорний",
-        "category":  "Смарт-годинники",
-        "availability":  "В наявності",
-        "opt":  "5",
-        "drop":  "230"
-    },
-    {
-        "name":  "GT9 Ultra Помаранчевий",
-        "category":  "Смарт-годинники",
-        "availability":  "В наявності",
-        "opt":  "5",
-        "drop":  "230"
-    },
-    {
-        "name":  "GT9 Ultra Білий",
-        "category":  "Смарт-годинники",
-        "availability":  "В наявності",
-        "opt":  "5",
-        "drop":  "230"
-    },
-    {
         "name":  "D20 (Y68) Чорний",
         "category":  "Смарт-годинники",
         "availability":  "В наявності",
