@@ -365,7 +365,7 @@
     drop: "640 грн",
     opt: "13,90$",
     bulk: "13,90$",
-    image: "images/markers/languo-m720-36.jpg",
+    image: "images/markers/languo-m720-48.jpg",
     availabilityUrl: "https://bit.ly/45isFp3",
     availability: "В наявності"
   },
@@ -375,7 +375,7 @@
     drop: "800 грн",
     opt: "17,30$",
     bulk: "17,30$",
-    image: "images/markers/languo-m720-48.jpg",
+    image: "images/markers/languo-m720-36.jpg",
     availabilityUrl: "https://bit.ly/45isFp3",
     availability: "В наявності"
   },
