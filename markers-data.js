@@ -352,7 +352,7 @@
   {
     name: "Маркери акрилові Languo M720-22, набір 24 кольори",
     category: "Маркери, фломастери",
-    drop: "460 грн",
+    drop: "470 грн",
     opt: "10,20$",
     bulk: "10,20$",
     image: "images/markers/languo-m720-24.jpg",
@@ -362,7 +362,7 @@
   {
     name: "Маркери акрилові Languo M720-23, набір 36 кольорів",
     category: "Маркери, фломастери",
-    drop: "630 грн",
+    drop: "640 грн",
     opt: "13,90$",
     bulk: "13,90$",
     image: "images/markers/languo-m720-36.jpg",
@@ -372,7 +372,7 @@
   {
     name: "Маркери акрилові Languo M720-24, набір 48 кольорів",
     category: "Маркери, фломастери",
-    drop: "780 грн",
+    drop: "800 грн",
     opt: "17,30$",
     bulk: "17,30$",
     image: "images/markers/languo-m720-48.jpg",
@@ -382,7 +382,7 @@
   {
     name: "Маркери акрилові Languo M720-25, набір 60 кольорів",
     category: "Маркери, фломастери",
-    drop: "920 грн",
+    drop: "940 грн",
     opt: "20,40$",
     bulk: "20,40$",
     image: "images/markers/languo-m720-60.jpg",
@@ -392,7 +392,7 @@
   {
     name: "Маркери акрилові Languo M720-29, набір 96 кольорів",
     category: "Маркери, фломастери",
-    drop: "1370 грн",
+    drop: "1400 грн",
     opt: "30,30$",
     bulk: "30,30$",
     image: "images/markers/languo-m720-96.jpg",
@@ -402,7 +402,7 @@
   {
     name: "Маркери акрилові Languo M720-30, набір 192 кольори",
     category: "Маркери, фломастери",
-    drop: "2490 грн",
+    drop: "2550 грн",
     opt: "55,30$",
     bulk: "55,30$",
     image: "images/markers/languo-m720-192.jpg",
@@ -412,7 +412,7 @@
   {
     name: "Маркери акрилові Languo M720-31, набір 240 кольорів",
     category: "Маркери, фломастери",
-    drop: "2940 грн",
+    drop: "3010 грн",
     opt: "65,30$",
     bulk: "65,30$",
     image: "images/markers/languo-m720-240.jpg",
@@ -422,7 +422,7 @@
   {
     name: "Маркери акрилові Languo M720-37, набір 288 кольорів",
     category: "Маркери, фломастери",
-    drop: "3840 грн",
+    drop: "3910 грн",
     opt: "85$",
     bulk: "85$",
     image: "images/markers/languo-m720-288.jpg",
@@ -432,7 +432,7 @@
   {
     name: "Маркери акрилові Languo M720-52, набір 384 кольори",
     category: "Маркери, фломастери",
-    drop: "4960 грн",
+    drop: "5060 грн",
     opt: "110$",
     bulk: "110$",
     image: "images/markers/languo-m720-384.jpg",
@@ -452,7 +452,7 @@
   {
     name: "Ручки гелеві акрилові Languo P650-17, набір 54 кольори",
     category: "Маркери, фломастери",
-    drop: "590 грн",
+    drop: "600 грн",
     opt: "13$",
     bulk: "13$",
     image: "images/markers/languo-p650-54.jpg",
@@ -462,7 +462,7 @@
   {
     name: "Ручки гелеві акрилові Languo P650-18, набір 72 кольори",
     category: "Маркери, фломастери",
-    drop: "760 грн",
+    drop: "780 грн",
     opt: "16,80$",
     bulk: "16,80$",
     image: "images/markers/languo-p650-72.jpg",
@@ -472,7 +472,7 @@
   {
     name: "Ручки гелеві акрилові Languo P650-19, набір 90 кольорів",
     category: "Маркери, фломастери",
-    drop: "940 грн",
+    drop: "960 грн",
     opt: "20,70$",
     bulk: "20,70$",
     image: "images/markers/languo-p650-90.jpg",
@@ -482,7 +482,7 @@
   {
     name: "Ручки гелеві акрилові Languo P650-20, набір 144 кольори",
     category: "Маркери, фломастери",
-    drop: "1500 грн",
+    drop: "1530 грн",
     opt: "33,20$",
     bulk: "33,20$",
     image: "images/markers/languo-p650-144.jpg",
