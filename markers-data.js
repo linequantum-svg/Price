@@ -17,7 +17,7 @@
     bulk: "7$",
     image: "images/markers/item-002.png",
     availabilityUrl: "https://bit.ly/45isFp3",
-    availability: "В наявності"
+    availability: "Немає в наявності"
   },
   {
     name: "Маркери акрилові GuangNa GN.8201F Skin Color, набір 24 кольори",
