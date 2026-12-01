@@ -69,6 +69,6 @@ const lightingProducts = [
     opt: "7$",
     bulk: "7$",
     image: "images/lighting/astronaut-standing-white-prom.jpg",
-    availability: "В наявності"
+    availability: "Немає в наявності"
   }
 ];
