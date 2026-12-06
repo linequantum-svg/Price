@@ -15,7 +15,7 @@
     opt: "11$",
     bulk: "11$",
     image: "images/powerbanks/powerbank-20000-black.jpg",
-    availability: "Немає в наявності"
+    availability: "В наявності"
   },
   {
     name: "Павербанк 20000 kj-C20 Бузковий",
