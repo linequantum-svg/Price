@@ -292,9 +292,9 @@
   {
     name: "Скетч-маркер 80шт",
     category: "Маркери, фломастери",
-    drop: "300 грн",
-    opt: "6,40$",
-    bulk: "6,40$",
+    drop: "290 грн",
+    opt: "6,30$",
+    bulk: "6,30$",
     image: "images/markers/item-028.png",
     availabilityUrl: "https://bit.ly/45isFp3",
     availability: "В наявності"
