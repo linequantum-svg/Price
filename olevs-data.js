@@ -207,7 +207,7 @@ const olevsProducts = [
           "bulk":  "15 $",
           "image":  "images/olevs/item-021.png",
           "availabilityUrl":  "https://bit.ly/45isFp3",
-          "availability":  "В наявності"
+          "availability":  "Немає в наявності"
       },
     {
         "name":  "Годинник Olevs 2870 Green Accents",
