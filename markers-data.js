@@ -487,7 +487,7 @@
     bulk: "33,20$",
     image: "images/markers/languo-p650-144.jpg",
     availabilityUrl: "https://bit.ly/45isFp3",
-    availability: "В наявності"
+    availability: "Немає в наявності"
   }
 ];
 
