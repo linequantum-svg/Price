@@ -224,6 +224,7 @@ const renderProducts = () => {
 
   productGrid.classList.toggle("is-grouped", !query);
   productGrid.replaceChildren(...(!query ? buildGroupedProducts(sorted) : sorted.map(buildCard)));
+  updateGroupNavigation(productGrid, "phone-case");
   emptyState.hidden = sorted.length !== 0;
   updateStats(sorted);
 };
@@ -250,6 +251,7 @@ async function initializeStockSync() {
 (async () => {
   await initializeStockSync();
   renderProducts();
+  scrollToInitialGroup(productGrid);
 })();
 
 
