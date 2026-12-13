@@ -86,7 +86,9 @@ function slugifySegment(value) {
 }
 
 export function createProductKey(product) {
-  return `${slugifySegment(product.category)}__${slugifySegment(product.name)}`;
+  // Keep existing stock records when listing M8 as another compatible model.
+  const stockName = String(product.name || "").replace(/^Ремінець силіконовий M5\/M6\/M7\/M8(?=\s+№)/, "Ремінець силіконовий M5/M6/M7");
+  return `${slugifySegment(product.category)}__${slugifySegment(stockName)}`;
 }
 
 export function getKnownProductCollections(scope = globalThis) {

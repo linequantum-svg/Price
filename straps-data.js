@@ -648,7 +648,7 @@ const strapsProducts = [
         "availability":  "В наявності"
     },
     {
-        "name":  "Ремінець силіконовий M5/M6/M7   №1",
+        "name":  "Ремінець силіконовий M5/M6/M7/M8   №1",
         "category":  "Ремінці",
         "drop":  "20 грн",
         "opt":  "0,3$",
@@ -657,7 +657,7 @@ const strapsProducts = [
         "availability":  "В наявності"
     },
     {
-        "name":  "Ремінець силіконовий M5/M6/M7   №2",
+        "name":  "Ремінець силіконовий M5/M6/M7/M8   №2",
         "category":  "Ремінці",
         "drop":  "20 грн",
         "opt":  "0,3$",
@@ -666,7 +666,7 @@ const strapsProducts = [
         "availability":  "В наявності"
     },
     {
-        "name":  "Ремінець силіконовий M5/M6/M7   №3",
+        "name":  "Ремінець силіконовий M5/M6/M7/M8   №3",
         "category":  "Ремінці",
         "drop":  "20 грн",
         "opt":  "0,3$",
@@ -675,7 +675,7 @@ const strapsProducts = [
         "availability":  "В наявності"
     },
     {
-        "name":  "Ремінець силіконовий M5/M6/M7   №4",
+        "name":  "Ремінець силіконовий M5/M6/M7/M8   №4",
         "category":  "Ремінці",
         "drop":  "20 грн",
         "opt":  "0,3$",
@@ -684,7 +684,7 @@ const strapsProducts = [
         "availability":  "В наявності"
     },
     {
-        "name":  "Ремінець силіконовий M5/M6/M7   №5",
+        "name":  "Ремінець силіконовий M5/M6/M7/M8   №5",
         "category":  "Ремінці",
         "drop":  "20 грн",
         "opt":  "0,3$",
@@ -693,7 +693,7 @@ const strapsProducts = [
         "availability":  "Немає в наявності"
     },
     {
-        "name":  "Ремінець силіконовий M5/M6/M7   №6",
+        "name":  "Ремінець силіконовий M5/M6/M7/M8   №6",
         "category":  "Ремінці",
         "drop":  "20 грн",
         "opt":  "0,3$",
@@ -702,7 +702,7 @@ const strapsProducts = [
         "availability":  "Немає в наявності"
     },
     {
-        "name":  "Ремінець силіконовий M5/M6/M7   №7",
+        "name":  "Ремінець силіконовий M5/M6/M7/M8   №7",
         "category":  "Ремінці",
         "drop":  "20 грн",
         "opt":  "0,3$",
@@ -711,7 +711,7 @@ const strapsProducts = [
         "availability":  "В наявності"
     },
     {
-        "name":  "Ремінець силіконовий M5/M6/M7   №8",
+        "name":  "Ремінець силіконовий M5/M6/M7/M8   №8",
         "category":  "Ремінці",
         "drop":  "20 грн",
         "opt":  "0,3$",
@@ -720,7 +720,7 @@ const strapsProducts = [
         "availability":  "Немає в наявності"
     },
     {
-        "name":  "Ремінець силіконовий M5/M6/M7   №9",
+        "name":  "Ремінець силіконовий M5/M6/M7/M8   №9",
         "category":  "Ремінці",
         "drop":  "20 грн",
         "opt":  "0,3$",
@@ -729,7 +729,7 @@ const strapsProducts = [
         "availability":  "В наявності"
     },
     {
-        "name":  "Ремінець силіконовий M5/M6/M7   №10",
+        "name":  "Ремінець силіконовий M5/M6/M7/M8   №10",
         "category":  "Ремінці",
         "drop":  "20 грн",
         "opt":  "0,3$",
@@ -738,7 +738,7 @@ const strapsProducts = [
         "availability":  "В наявності"
     },
     {
-        "name":  "Ремінець силіконовий M5/M6/M7   №11",
+        "name":  "Ремінець силіконовий M5/M6/M7/M8   №11",
         "category":  "Ремінці",
         "drop":  "20 грн",
         "opt":  "0,3$",
@@ -747,7 +747,7 @@ const strapsProducts = [
         "availability":  "В наявності"
     },
     {
-        "name":  "Ремінець силіконовий M5/M6/M7   №12",
+        "name":  "Ремінець силіконовий M5/M6/M7/M8   №12",
         "category":  "Ремінці",
         "drop":  "20 грн",
         "opt":  "0,3$",
@@ -756,7 +756,7 @@ const strapsProducts = [
         "availability":  "В наявності"
     },
     {
-        "name":  "Ремінець силіконовий M5/M6/M7   №13",
+        "name":  "Ремінець силіконовий M5/M6/M7/M8   №13",
         "category":  "Ремінці",
         "drop":  "20 грн",
         "opt":  "0,3$",
@@ -765,7 +765,7 @@ const strapsProducts = [
         "availability":  "В наявності"
     },
     {
-        "name":  "Ремінець силіконовий M5/M6/M7   №14",
+        "name":  "Ремінець силіконовий M5/M6/M7/M8   №14",
         "category":  "Ремінці",
         "drop":  "20 грн",
         "opt":  "0,3$",
@@ -774,7 +774,7 @@ const strapsProducts = [
         "availability":  "Немає в наявності"
     },
     {
-        "name":  "Ремінець силіконовий M5/M6/M7   №15",
+        "name":  "Ремінець силіконовий M5/M6/M7/M8   №15",
         "category":  "Ремінці",
         "drop":  "20 грн",
         "opt":  "0,3$",
@@ -783,7 +783,7 @@ const strapsProducts = [
         "availability":  "В наявності"
     },
     {
-        "name":  "Ремінець силіконовий M5/M6/M7   №16",
+        "name":  "Ремінець силіконовий M5/M6/M7/M8   №16",
         "category":  "Ремінці",
         "drop":  "20 грн",
         "opt":  "0,3$",
@@ -792,7 +792,7 @@ const strapsProducts = [
         "availability":  "В наявності"
     },
     {
-        "name":  "Ремінець силіконовий M5/M6/M7   №17",
+        "name":  "Ремінець силіконовий M5/M6/M7/M8   №17",
         "category":  "Ремінці",
         "drop":  "20 грн",
         "opt":  "0,3$",
@@ -801,7 +801,7 @@ const strapsProducts = [
         "availability":  "В наявності"
     },
     {
-        "name":  "Ремінець силіконовий M5/M6/M7   №18",
+        "name":  "Ремінець силіконовий M5/M6/M7/M8   №18",
         "category":  "Ремінці",
         "drop":  "20 грн",
         "opt":  "0,3$",
@@ -810,7 +810,7 @@ const strapsProducts = [
         "availability":  "Немає в наявності"
     },
     {
-        "name":  "Ремінець силіконовий M5/M6/M7   №19",
+        "name":  "Ремінець силіконовий M5/M6/M7/M8   №19",
         "category":  "Ремінці",
         "drop":  "20 грн",
         "opt":  "0,3$",
@@ -819,7 +819,7 @@ const strapsProducts = [
         "availability":  "В наявності"
     },
     {
-        "name":  "Ремінець силіконовий M5/M6/M7   №20",
+        "name":  "Ремінець силіконовий M5/M6/M7/M8   №20",
         "category":  "Ремінці",
         "drop":  "20 грн",
         "opt":  "0,3$",
@@ -828,7 +828,7 @@ const strapsProducts = [
         "availability":  "В наявності"
     },
     {
-        "name":  "Ремінець силіконовий M5/M6/M7   №21",
+        "name":  "Ремінець силіконовий M5/M6/M7/M8   №21",
         "category":  "Ремінці",
         "drop":  "20 грн",
         "opt":  "0,3$",
@@ -837,7 +837,7 @@ const strapsProducts = [
         "availability":  "В наявності"
     },
     {
-        "name":  "Ремінець силіконовий M5/M6/M7   №22",
+        "name":  "Ремінець силіконовий M5/M6/M7/M8   №22",
         "category":  "Ремінці",
         "drop":  "20 грн",
         "opt":  "0,3$",
@@ -846,7 +846,7 @@ const strapsProducts = [
         "availability":  "В наявності"
     },
     {
-        "name":  "Ремінець силіконовий M5/M6/M7   №23",
+        "name":  "Ремінець силіконовий M5/M6/M7/M8   №23",
         "category":  "Ремінці",
         "drop":  "20 грн",
         "opt":  "0,3$",
@@ -855,7 +855,7 @@ const strapsProducts = [
         "availability":  "В наявності"
     },
     {
-        "name":  "Ремінець силіконовий M5/M6/M7   №24",
+        "name":  "Ремінець силіконовий M5/M6/M7/M8   №24",
         "category":  "Ремінці",
         "drop":  "20 грн",
         "opt":  "0,3$",
@@ -864,7 +864,7 @@ const strapsProducts = [
         "availability":  "В наявності"
     },
     {
-        "name":  "Ремінець силіконовий M5/M6/M7   №25",
+        "name":  "Ремінець силіконовий M5/M6/M7/M8   №25",
         "category":  "Ремінці",
         "drop":  "20 грн",
         "opt":  "0,3$",
