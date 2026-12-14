@@ -20,8 +20,8 @@ const overEarHeadphonesProducts = [
   {"name":"Навушники з вушками VIV-23M рожеві","category":"Накладні навушники","drop":"210 грн","opt":"4,5$","bulk":"4,5$","image":"images/wireless-headphones/viv23m-pink-prom.jpg","availability":"В наявності"},
   {"name":"Навушники з вушками VIV-23M зелені","category":"Накладні навушники","drop":"210 грн","opt":"4,5$","bulk":"4,5$","image":"","availability":"В наявності"},
   {"name":"P47 Чорний","category":"Накладні навушники","drop":"160 грн","opt":"3,5$","bulk":"3,5$","image":"images/wireless-headphones/p47-black-prom.jpg","availability":"В наявності"},
-  {"name":"P47 Білий","category":"Накладні навушники","drop":"160 грн","opt":"3,5$","bulk":"3,5$","image":"images/wireless-headphones/p47-white-black-prom.jpg","availability":"В наявності"},
-  {"name":"P47 Червоний","category":"Накладні навушники","drop":"160 грн","opt":"3,5$","bulk":"3,5$","image":"images/wireless-headphones/p47-gray-red-prom.jpg","availability":"В наявності"},
-  {"name":"P47 Синій","category":"Накладні навушники","drop":"160 грн","opt":"3,5$","bulk":"3,5$","image":"images/wireless-headphones/p47-blue-prom.jpg","availability":"Немає в наявності"},
-  {"name":"P47 Зелений","category":"Накладні навушники","drop":"160 грн","opt":"3,5$","bulk":"3,5$","image":"","availability":"В наявності"}
+  {"name":"P47 Білий","category":"Накладні навушники","drop":"160 грн","opt":"3,5$","bulk":"3,5$","image":"images/wireless-headphones/p47-white.jpg","availability":"В наявності"},
+  {"name":"P47 Червоний","category":"Накладні навушники","drop":"160 грн","opt":"3,5$","bulk":"3,5$","image":"images/wireless-headphones/p47-red.jpg","availability":"В наявності"},
+  {"name":"P47 Синій","category":"Накладні навушники","drop":"160 грн","opt":"3,5$","bulk":"3,5$","image":"images/wireless-headphones/p47-blue.jpg","availability":"Немає в наявності"},
+  {"name":"P47 Зелений","category":"Накладні навушники","drop":"160 грн","opt":"3,5$","bulk":"3,5$","image":"images/wireless-headphones/p47-green.jpg","availability":"В наявності"}
 ];
