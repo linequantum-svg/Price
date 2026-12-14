@@ -22,6 +22,6 @@ const overEarHeadphonesProducts = [
   {"name":"P47 Чорний","category":"Накладні навушники","drop":"160 грн","opt":"3,5$","bulk":"3,5$","image":"images/wireless-headphones/p47-black-prom.jpg","availability":"В наявності"},
   {"name":"P47 Білий","category":"Накладні навушники","drop":"160 грн","opt":"3,5$","bulk":"3,5$","image":"images/wireless-headphones/p47-white-black-prom.jpg","availability":"В наявності"},
   {"name":"P47 Червоний","category":"Накладні навушники","drop":"160 грн","opt":"3,5$","bulk":"3,5$","image":"images/wireless-headphones/p47-gray-red-prom.jpg","availability":"В наявності"},
-  {"name":"P47 Синій","category":"Накладні навушники","drop":"160 грн","opt":"3,5$","bulk":"3,5$","image":"images/wireless-headphones/p47-blue-prom.jpg","availability":"В наявності"},
+  {"name":"P47 Синій","category":"Накладні навушники","drop":"160 грн","opt":"3,5$","bulk":"3,5$","image":"images/wireless-headphones/p47-blue-prom.jpg","availability":"Немає в наявності"},
   {"name":"P47 Зелений","category":"Накладні навушники","drop":"160 грн","opt":"3,5$","bulk":"3,5$","image":"","availability":"В наявності"}
 ];
