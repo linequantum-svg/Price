@@ -155,7 +155,17 @@
     drop: "",
     opt: "",
     bulk: "",
-    image: "",
+    image: "images/markers/guangna-488.jpg",
+    availabilityUrl: "https://bit.ly/45isFp3",
+    availability: "Немає в наявності"
+  },
+  {
+    name: "GuangNa Acrylic brush marker — набір 576 шт.",
+    category: "Маркери, фломастери",
+    drop: "",
+    opt: "",
+    bulk: "",
+    image: "images/markers/guangna-576.jpg",
     availabilityUrl: "https://bit.ly/45isFp3",
     availability: "Немає в наявності"
   },
