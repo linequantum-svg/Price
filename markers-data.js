@@ -152,7 +152,7 @@
   {
     name: "Маркер GuangNa Acrylic brush marker GN.8101 488шт",
     category: "Маркери, фломастери",
-    drop: "",
+    drop: "7270 грн",
     opt: "158$",
     bulk: "158$",
     image: "images/markers/guangna-488.jpg",
@@ -162,7 +162,7 @@
   {
     name: "Маркер GuangNa Acrylic brush marker GN.8101 576шт",
     category: "Маркери, фломастери",
-    drop: "",
+    drop: "8510 грн",
     opt: "185$",
     bulk: "185$",
     image: "images/markers/guangna-576.jpg",
