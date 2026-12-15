@@ -87,7 +87,7 @@
     bulk: "34$",
     image: "images/markers/item-008.png",
     availabilityUrl: "https://bit.ly/45isFp3",
-    availability: "Немає в наявності"
+    availability: "В наявності"
   },
   {
     name: "Маркер GuangNa Acrylic brush marker GN.8101 168шт",
@@ -97,7 +97,7 @@
     bulk: "47$",
     image: "images/markers/item-009.png",
     availabilityUrl: "https://bit.ly/45isFp3",
-    availability: "Немає в наявності"
+    availability: "В наявності"
   },
   {
     name: "Маркер GuangNa Acrylic brush marker GN.8101 240шт",
