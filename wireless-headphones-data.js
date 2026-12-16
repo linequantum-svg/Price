@@ -40,7 +40,6 @@
   {"name":"Inpods Сірий","category":"????????? TWS","drop":"120 грн","opt":"2,5$","bulk":"2,5$","image":"images/wireless-headphones/inpods-gray-prom.jpg","availability":"В наявності"},
   {"name":"Inpods Червоний","category":"????????? TWS","drop":"120 грн","opt":"2,5$","bulk":"2,5$","image":"images/wireless-headphones/inpods-red-prom.jpg","availability":"В наявності"},
   {"name":"i100","category":"????????? TWS","drop":"230 грн","opt":"5$","bulk":"5$","image":"images/wireless-headphones/i100-prom.jpg","availability":"В наявності"},
-  {"name":"i200","category":"????????? TWS","drop":"250 грн","opt":"5,5$","bulk":"5,5$","image":"images/wireless-headphones/i200-prom.jpg","availability":"В наявності"},
   {"name":"E7S Чорний","category":"????????? TWS","drop":"230 грн","opt":"5$","bulk":"5$","image":"images/wireless-headphones/e7s-black-prom.jpg","availability":"В наявності"},
   {"name":"E7S Рожевий","category":"????????? TWS","drop":"230 грн","opt":"5$","bulk":"5$","image":"images/wireless-headphones/e7s-pink-prom.jpg","availability":"В наявності"},
   {"name":"E7S Білий","category":"????????? TWS","drop":"230 грн","opt":"5$","bulk":"5$","image":"images/wireless-headphones/e7s-white-prom.jpg","availability":"В наявності"},
