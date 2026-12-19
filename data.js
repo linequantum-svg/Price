@@ -413,13 +413,6 @@
         "drop":  "900"
     },
     {
-        "name":  "Маркер GuangNa Acrylic brush marker GN.8101 100шт",
-        "category":  "Маркери, фломастери",
-        "availability":  "Немає в наявності",
-        "opt":  "28",
-        "drop":  "1260"
-    },
-    {
         "name":  "Маркер GuangNa Acrylic brush marker GN.8101 120шт",
         "category":  "Маркери, фломастери",
         "availability":  "В наявності",
