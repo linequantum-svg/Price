@@ -69,6 +69,6 @@ const miceProducts = [
     opt: "2,70$",
     bulk: "2,70$",
     image: "https://images.prom.ua/7654991601_w640_h640_igrovaya-provodnaya-mysh.jpg",
-    availability: "В наявності"
+    availability: "Немає в наявності"
   }
 ];
