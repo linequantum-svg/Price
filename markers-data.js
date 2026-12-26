@@ -247,7 +247,7 @@
     bulk: "29$",
     image: "images/markers/item-021.png",
     availabilityUrl: "https://bit.ly/45isFp3",
-    availability: "В наявності"
+    availability: "Немає в наявності"
   },
   {
     name: "Скетч-маркер 24шт",
