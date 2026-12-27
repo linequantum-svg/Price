@@ -487,7 +487,7 @@
     bulk: "20,70$",
     image: "images/markers/languo-p650-90.jpg",
     availabilityUrl: "https://bit.ly/45isFp3",
-    availability: "В наявності"
+    availability: "Немає в наявності"
   },
   {
     name: "Ручки гелеві акрилові Languo P650-20, набір 144 кольори",
