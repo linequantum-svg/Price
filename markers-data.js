@@ -397,7 +397,7 @@
     bulk: "20,40$",
     image: "images/markers/languo-m720-60.jpg",
     availabilityUrl: "https://bit.ly/45isFp3",
-    availability: "В наявності"
+    availability: "Немає в наявності"
   },
   {
     name: "Маркери акрилові Languo M720-29, набір 96 кольорів",
