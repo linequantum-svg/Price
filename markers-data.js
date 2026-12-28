@@ -237,7 +237,7 @@
     bulk: "17$",
     image: "images/markers/item-020.png",
     availabilityUrl: "https://bit.ly/45isFp3",
-    availability: "В наявності"
+    availability: "Немає в наявності"
   },
   {
     name: "Маркер GuangNa Acrylic Marker GN.7100 100шт",
