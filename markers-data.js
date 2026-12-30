@@ -17,7 +17,7 @@
     bulk: "7$",
     image: "images/markers/item-002.png",
     availabilityUrl: "https://bit.ly/45isFp3",
-    availability: "В наявності"
+    availability: "Немає в наявності"
   },
   {
     name: "Маркери акрилові GuangNa GN.8201F Skin Color, набір 24 кольори",
@@ -37,7 +37,7 @@
     bulk: "10$",
     image: "images/markers/item-003.png",
     availabilityUrl: "https://bit.ly/45isFp3",
-    availability: "В наявності"
+    availability: "Немає в наявності"
   },
   {
     name: "Маркер GuangNa Acrylic brush marker GN.8101 48шт",
@@ -47,7 +47,7 @@
     bulk: "13,5$",
     image: "images/markers/item-004.png",
     availabilityUrl: "https://bit.ly/45isFp3",
-    availability: "В наявності"
+    availability: "Немає в наявності"
   },
   {
     name: "Маркер GuangNa Acrylic brush marker GN.8101 60шт",
@@ -57,7 +57,7 @@
     bulk: "17$",
     image: "images/markers/item-005.png",
     availabilityUrl: "https://bit.ly/45isFp3",
-    availability: "В наявності"
+    availability: "Немає в наявності"
   },
   {
     name: "Маркер GuangNa Acrylic brush marker GN.8101 72шт",
@@ -67,7 +67,7 @@
     bulk: "20$",
     image: "images/markers/item-006.png",
     availabilityUrl: "https://bit.ly/45isFp3",
-    availability: "В наявності"
+    availability: "Немає в наявності"
   },
   {
     name: "Маркер GuangNa Acrylic brush marker GN.8101 120шт",
