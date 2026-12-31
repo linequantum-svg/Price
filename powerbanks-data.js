@@ -23,7 +23,7 @@
     drop: "2300 грн",
     opt: "50$",
     bulk: "50$",
-    image: "images/powerbanks/remax-rpp-100.jpg",
+    image: "images/powerbanks/remax-rpp-100-front.png",
     availability: "В наявності"
   },
   {
