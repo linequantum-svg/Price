@@ -1,5 +1,41 @@
 ﻿const powerbanksProducts = [
   {
+    name: "Павербанк Remax RPP-161 50000 мА·год",
+    category: "Павербанки, зарядні пристрої",
+    drop: "1430 грн",
+    opt: "31$",
+    bulk: "31$",
+    image: "images/powerbanks/remax-rpp-161.png",
+    availability: "В наявності"
+  },
+  {
+    name: "Павербанк Remax RPP-123 60000 мА·год",
+    category: "Павербанки, зарядні пристрої",
+    drop: "1710 грн",
+    opt: "37$",
+    bulk: "37$",
+    image: "images/powerbanks/remax-rpp-123.png",
+    availability: "В наявності"
+  },
+  {
+    name: "Павербанк Remax RPP-100 60000 мА·год",
+    category: "Павербанки, зарядні пристрої",
+    drop: "2300 грн",
+    opt: "50$",
+    bulk: "50$",
+    image: "images/powerbanks/remax-rpp-100.png",
+    availability: "В наявності"
+  },
+  {
+    name: "Павербанк Remax RPP-118 80000 мА·год",
+    category: "Павербанки, зарядні пристрої",
+    drop: "2120 грн",
+    opt: "46$",
+    bulk: "46$",
+    image: "images/powerbanks/remax-rpp-118.png",
+    availability: "В наявності"
+  },
+  {
     name: "Павербанк 20000 kj-C20 Білий",
     category: "Павербанки, зарядні пристрої",
     drop: "480 грн",
