@@ -59,7 +59,7 @@ const lightingProducts = [
     drop: "260 грн",
     opt: "6$",
     bulk: "6$",
-    image: "images/lighting/astronaut-sitting-black-prom.jpg",
+    image: "images/lighting/astronaut-sitting-black.png",
     availability: "В наявності"
   },
   {
